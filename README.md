@@ -1,5 +1,4 @@
-## Hi there 👋
-#I'm Parth
+## Hi, I'm Parth
 
 
 
